@@ -58,6 +58,6 @@ To use the Weather App, simply enter the name of the city in the search bar and 
 For any inquiries, reach out at [kaushalsahu.me@gmailcom](mailto:kaushalsahu.me@gmailcom).<br>
 GitHub: [@kaushalsahu07](https://github.com/kaushalsahu07).<br>
 Linkedin: [@kaushalsahu07](https://www.linkedin.com/in/sahukaushal).<br>
-Instagram: [@cd.kaushal](https://www.instagram.com/cd.kaushal?igsh=cTVram1ia3Vvamxz).<br>
-Portfolio: [Website Link ](https://kaushalsahu07.github.io/portfolio/).<br>
-X (Tweeter): [@kaushalsahu_07](https://x.com/kaushalsahu_07?t=7nk-jApWrJkgW6YwklJZWQ&s=09).<br>
+Instagram: [@cd.kaushal](https://www.instagram.com/cdkaushal).<br>
+Portfolio: [Website Link ](https://sahukaushal/).<br>
+X (Tweeter): [@kaushalsahu_07](https://x.com/kaushalrsahu).<br>
